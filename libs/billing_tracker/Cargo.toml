@@ -1,0 +1,11 @@
+# Isolated, dependency-free tracking crate (spec §1.1 tracking lives in the fork; §9 heavy tests).
+# `[workspace]` makes it independent of the parent RustDesk cargo workspace for now; it gets
+# wired into the client in Phase 4. Pure logic — no RustDesk source, no I/O, fully simulatable.
+[package]
+name = "billing_tracker"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+[workspace]
